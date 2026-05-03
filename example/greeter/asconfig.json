@@ -1,0 +1,18 @@
+{
+  "targets": {
+    "release": {
+      "outFile": "build/greeter.wasm",
+      "textFile": "build/greeter.wat",
+      "sourceMap": false,
+      "optimizeLevel": 2,
+      "shrinkLevel": 1,
+      "converge": false,
+      "noAssert": false
+    }
+  },
+  "options": {
+    "bindings": "esm",
+    "exportRuntime": true,
+    "transform": ["json-as"]
+  }
+}
