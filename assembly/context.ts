@@ -5,7 +5,7 @@ import { JSON } from "json-as";
 // JSON response parsing helpers
 // ---------------------------------------------------------------------------
 // The host returns a minimal JSON string from create_promise. We avoid pulling
-// in a full JSON library and instead use cheap string-inclusion checks. The
+// in a full JSON library and instead use inexpensive string-inclusion checks. The
 // two shapes we need to distinguish are:
 //
 //   { "kind": "failure" }
